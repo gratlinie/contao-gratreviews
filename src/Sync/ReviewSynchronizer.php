@@ -50,12 +50,12 @@ class ReviewSynchronizer
     }
 
     /**
-     * @return list<int> IDs der abrufbaren Quellen (Google, ProvenExpert), deren Abruf fällig ist
+     * @return list<int> IDs der abrufbaren Quellen (Google, ProvenExpert) mit automatischem Abruf, deren Abruf fällig ist
      */
     public function dueSources(int $now): array
     {
         return array_map('intval', $this->db->fetchFirstColumn(
-            "SELECT id FROM tl_gr_source WHERE published = 1 AND lastSync + syncInterval <= ? AND ((type = 'google' AND googlePlaceId != '') OR (type = 'provenexpert' AND peApiId != '' AND peApiKey != ''))",
+            "SELECT id FROM tl_gr_source WHERE published = 1 AND autoSync = 1 AND lastSync + syncInterval <= ? AND ((type = 'google' AND googlePlaceId != '') OR (type = 'provenexpert' AND peApiId != '' AND peApiKey != ''))",
             [$now],
         ));
     }

@@ -19,6 +19,7 @@ $GLOBALS['TL_LANG']['tl_gr_source']['googlePlaceId'] = ['Unternehmensprofil', 'T
 $GLOBALS['TL_LANG']['tl_gr_source']['peApiId'] = ['API-ID', 'Bei ProvenExpert unter <em>Administration → Developer API</em>.'];
 $GLOBALS['TL_LANG']['tl_gr_source']['peApiKey'] = ['API-Key', 'Bei ProvenExpert unter <em>Administration → Developer API</em>. Nach dem Speichern werden die Bewertungen sofort abgerufen.'];
 $GLOBALS['TL_LANG']['tl_gr_source']['language'] = ['Sprache', 'Sprache für Name und Adresse (z. B. „de“). Bewertungen erscheinen immer im Original.'];
+$GLOBALS['TL_LANG']['tl_gr_source']['autoSync'] = ['Automatisch abrufen', 'Neue Bewertungen per Cronjob im gewählten Abstand holen. Ohne Häkchen ruft nur noch „Jetzt abrufen“ ab – das überschreibt im Backend geänderte Texte abgerufener Bewertungen.'];
 $GLOBALS['TL_LANG']['tl_gr_source']['syncInterval'] = ['Abruf alle', 'Google liefert je Abruf höchstens die 5 relevantesten Bewertungen; neue werden gesammelt, ältere bleiben erhalten. Jeder Abruf wird über das Cloud-Projekt abgerechnet. ProvenExpert liefert alle Bewertungen; dort gelöschte oder unveröffentlichte werden hier entfernt.'];
 $GLOBALS['TL_LANG']['tl_gr_source']['intervals'] = [3600 => 'Stunde', 21600 => '6 Stunden', 86400 => 'Tag', 604800 => 'Woche'];
 $GLOBALS['TL_LANG']['tl_gr_source']['avatarFolder'] = ['Ordner für Profilbilder', 'Hier werden die Profilbilder der Bewertenden gespeichert, damit die Website sie selbst ausliefert. Leer: „files/bewertungen“.'];

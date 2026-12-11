@@ -9,16 +9,19 @@ Contao 5.7, PHP ≥ 8.3. Läuft auch ohne GratFrame (eigene Styles mit `--gr-*`-
 
 - **Quellen** (Backend → Inhalte → Bewertungen):
   - *Google*: API-Schlüssel des Kunden, Profil per Suche (Firmenname, Ort) auswählen, Abruf per Cronjob im
-    gewählten Intervall, „Jetzt abrufen“ in der Liste, Befehl `gratreviews:sync [id]`.
+    gewählten Intervall (abschaltbar: „Automatisch abrufen“), „Jetzt abrufen“ in der Liste, Befehl
+    `gratreviews:sync [id]`.
   - *ProvenExpert*: API-ID und API-Key des Profils, Abruf wie bei Google. Note und Anzahl in jedem Paket, die
     einzelnen Bewertungen ab Paket PREMIUM.
   - *Eigene Bewertungen*: von Hand gepflegt, z. B. ältere Bewertungen oder per Mail erhaltene.
-- **Bewertungen** je Quelle: veröffentlichen/ausblenden und hervorheben – bleibt beim nächsten Abruf erhalten.
+- **Bewertungen** je Quelle: veröffentlichen/ausblenden, hervorheben und ein kurzes **Zitat** als Überschrift –
+  bleibt beim nächsten Abruf erhalten. Wer Texte abgerufener Bewertungen kürzt, schaltet „Automatisch abrufen“ ab,
+  sonst überschreibt der nächste Abruf sie.
 - **Inhaltselemente**:
   - *Bewertungen: Übersicht* – Gesamtnote mit Sternen, Anzahl, je Quelle eine Zeile, Links „Alle Bewertungen
     bei Google“ (bzw. „bei ProvenExpert“, erste gewählte Quelle mit Link) und „Bewertung schreiben“ (nur Google).
-  - *Bewertungen: Liste* – Raster oder Slider, Anzahl, Reihenfolge, Mindeststerne, „nur mit Text“; lange Texte
-    mit „Weiterlesen“.
+  - *Bewertungen: Liste* – Raster oder Slider, Anzahl, Reihenfolge, Mindeststerne, „nur mit Text“, „ohne Links“;
+    lange Texte mit „Weiterlesen“.
   - Beide mit **Hinweis zur Echtheit** (§ 5b Abs. 3 UWG), Standardtext je nach Quelle oder eigener Text.
 - **Datenschutz**: Profilbilder der Bewertenden werden lokal gespeichert (Standard `files/bewertungen`) und
   verkleinert ausgeliefert – Besucher laden nichts von Google. Links zu Google erst beim Klick.
@@ -64,7 +67,7 @@ ausführt oder `https://<domain>/_contao/cron` aufruft.
 ## Styling
 
 Variablen u. a. `--gr-star-color`, `--gr-star-size`, `--gr-card-bg`, `--gr-card-border`, `--gr-card-radius`,
-`--gr-card-min`, `--gr-gap`, `--gr-slide-width`, `--gr-text-lines`, `--gr-summary-size`, `--gr-muted`.
+`--gr-card-min`, `--gr-gap`, `--gr-quote-size`, `--gr-slide-width`, `--gr-text-lines`, `--gr-summary-size`, `--gr-muted`.
 Alle Selektoren in `:where()` – jedes Projekt-CSS überschreibt sie ohne Spezifitätskampf.
 
 ## Test ohne Google/ProvenExpert

@@ -52,8 +52,8 @@ $GLOBALS['TL_DCA']['tl_gr_source'] = [
     'palettes' => [
         '__selector__' => ['type'],
         'default' => '{title_legend},title,type',
-        'google' => '{title_legend},title,type;{google_legend},googleApiKey,googleQuery,googlePlaceId,language;{sync_legend},syncInterval,avatarFolder;{status_legend},placeName,placeAddress,ratingAverage,ratingCount,lastSync,lastStatus;{publish_legend},published',
-        'provenexpert' => '{title_legend},title,type;{provenexpert_legend},peApiId,peApiKey,profileUrl;{sync_legend},syncInterval;{status_legend},ratingAverage,ratingCount,lastSync,lastStatus;{publish_legend},published',
+        'google' => '{title_legend},title,type;{google_legend},googleApiKey,googleQuery,googlePlaceId,language;{sync_legend},autoSync,syncInterval,avatarFolder;{status_legend},placeName,placeAddress,ratingAverage,ratingCount,lastSync,lastStatus;{publish_legend},published',
+        'provenexpert' => '{title_legend},title,type;{provenexpert_legend},peApiId,peApiKey,profileUrl;{sync_legend},autoSync,syncInterval;{status_legend},ratingAverage,ratingCount,lastSync,lastStatus;{publish_legend},published',
         'manual' => '{title_legend},title,type;{link_legend},profileUrl;{publish_legend},published',
     ],
     'fields' => [
@@ -106,6 +106,11 @@ $GLOBALS['TL_DCA']['tl_gr_source'] = [
             'inputType' => 'text',
             'eval' => ['maxlength' => 8, 'rgxp' => 'language', 'tl_class' => 'w50'],
             'sql' => "varchar(8) NOT NULL default 'de'",
+        ],
+        'autoSync' => [
+            'inputType' => 'checkbox',
+            'eval' => ['tl_class' => 'w50 m12'],
+            'sql' => ['type' => 'boolean', 'default' => true],
         ],
         'syncInterval' => [
             'inputType' => 'select',

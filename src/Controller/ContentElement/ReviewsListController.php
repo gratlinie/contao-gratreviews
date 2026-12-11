@@ -15,7 +15,7 @@ use Symfony\Component\HttpFoundation\Request;
 use Symfony\Component\HttpFoundation\Response;
 
 /**
- * Liste der Bewertungen als Raster oder Slider: Sterne, Text (lange Texte aufklappbar), Name mit lokal
+ * Liste der Bewertungen als Raster oder Slider: Sterne, Zitat, Text (lange Texte aufklappbar), Name mit lokal
  * gespeichertem Profilbild, Datum und Herkunft.
  */
 #[AsContentElement('gr_list', category: 'gratreviews')]
@@ -42,6 +42,7 @@ class ReviewsListController extends AbstractReviewsController
         }
 
         $template->set('gr_reviews', $rows);
+        $template->set('gr_no_links', (bool) $model->grNoLinks);
         $template->set('gr_layout', 'slider' === $model->grLayout ? 'slider' : 'grid');
         $this->addNotice($template, $model, $sources);
 

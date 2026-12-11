@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.2.0 (2026-12-11)
+
+- Quelle: neue Checkbox *Automatisch abrufen* (Standard an). Ohne Häkchen überspringt der Cronjob die Quelle,
+  „Jetzt abrufen“ und `gratreviews:sync` funktionieren weiter
+- Bewertung: neues Feld *Zitat* – steht in der Liste als Überschrift (`h3.gr-review__quote`, Größe über
+  `--gr-quote-size`) über dem Text und bleibt beim Abruf erhalten
+- Liste: neue Option *Ohne Links* – Name und Herkunft (Google, ProvenExpert) erscheinen als reiner Text
+- Datenbank: neue Felder `tl_gr_source.autoSync`, `tl_gr_review.quote`, `tl_content.grNoLinks` – `contao:migrate`
+  ausführen
+
 ## 0.1.3 (2026-11-19)
 
 - Neue Quellenart *ProvenExpert* (API-ID + API-Key): Gesamtnote und Anzahl in jedem Paket, alle einzelnen

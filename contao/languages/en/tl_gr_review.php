@@ -10,6 +10,7 @@ $GLOBALS['TL_LANG']['tl_gr_review']['publish_legend'] = 'Publishing';
 $GLOBALS['TL_LANG']['tl_gr_review']['author'] = ['Name', 'As it should appear on the website.'];
 $GLOBALS['TL_LANG']['tl_gr_review']['rating'] = ['Stars', ''];
 $GLOBALS['TL_LANG']['tl_gr_review']['date'] = ['Date', ''];
+$GLOBALS['TL_LANG']['tl_gr_review']['quote'] = ['Quote', 'Short quote from the review, shown as a heading above the text. Kept on the next fetch.'];
 $GLOBALS['TL_LANG']['tl_gr_review']['text'] = ['Text', ''];
 $GLOBALS['TL_LANG']['tl_gr_review']['authorUrl'] = ['Profile link', 'For Google: the reviewer’s Google profile.'];
 $GLOBALS['TL_LANG']['tl_gr_review']['avatar'] = ['Profile picture', 'Stored locally for Google; empty: initials.'];

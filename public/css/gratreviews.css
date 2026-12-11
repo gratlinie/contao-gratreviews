@@ -118,6 +118,12 @@
   border-color: var(--gr-featured-border, var(--gf-color-primary, currentColor));
 }
 
+:where(.gr-review__quote) {
+  margin: 0;
+  font-size: var(--gr-quote-size, inherit);
+  text-wrap: balance;
+}
+
 :where(.gr-review__text) {
   position: relative;
 }

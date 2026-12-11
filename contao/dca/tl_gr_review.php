@@ -43,7 +43,7 @@ $GLOBALS['TL_DCA']['tl_gr_review'] = [
         ],
     ],
     'palettes' => [
-        'default' => '{review_legend},author,rating,date,text;{author_legend:hide},authorUrl,avatar;{source_legend:hide},reviewUrl,language,externalId;{publish_legend},featured,published',
+        'default' => '{review_legend},author,rating,date,quote,text;{author_legend:hide},authorUrl,avatar;{source_legend:hide},reviewUrl,language,externalId;{publish_legend},featured,published',
     ],
     'fields' => [
         'id' => [
@@ -82,6 +82,12 @@ $GLOBALS['TL_DCA']['tl_gr_review'] = [
             'default' => time(),
             'eval' => ['rgxp' => 'date', 'mandatory' => true, 'datepicker' => true, 'tl_class' => 'w50 wizard'],
             'sql' => 'int(10) unsigned NOT NULL default 0',
+        ],
+        'quote' => [
+            'search' => true,
+            'inputType' => 'text',
+            'eval' => ['maxlength' => 255, 'tl_class' => 'clr long'],
+            'sql' => "varchar(255) NOT NULL default ''",
         ],
         'text' => [
             'search' => true,

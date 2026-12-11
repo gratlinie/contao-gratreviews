@@ -19,6 +19,7 @@ $GLOBALS['TL_LANG']['tl_gr_source']['googlePlaceId'] = ['Business profile', 'Sea
 $GLOBALS['TL_LANG']['tl_gr_source']['peApiId'] = ['API ID', 'On ProvenExpert under <em>Administration → Developer API</em>.'];
 $GLOBALS['TL_LANG']['tl_gr_source']['peApiKey'] = ['API key', 'On ProvenExpert under <em>Administration → Developer API</em>. The reviews are fetched right after saving.'];
 $GLOBALS['TL_LANG']['tl_gr_source']['language'] = ['Language', 'Language for name and address (e.g. “de”). Reviews always appear in their original language.'];
+$GLOBALS['TL_LANG']['tl_gr_source']['autoSync'] = ['Fetch automatically', 'Fetch new reviews via cron job at the chosen interval. Unchecked, only “Fetch now” fetches – which overwrites texts of fetched reviews edited in the back end.'];
 $GLOBALS['TL_LANG']['tl_gr_source']['syncInterval'] = ['Fetch every', 'Google returns at most the 5 most relevant reviews per request; new ones are collected, older ones are kept. Every request is billed to the Cloud project. ProvenExpert returns all reviews; reviews deleted or unpublished there are removed here.'];
 $GLOBALS['TL_LANG']['tl_gr_source']['intervals'] = [3600 => 'hour', 21600 => '6 hours', 86400 => 'day', 604800 => 'week'];
 $GLOBALS['TL_LANG']['tl_gr_source']['avatarFolder'] = ['Folder for profile pictures', 'Reviewers’ profile pictures are stored here so the website serves them itself. Empty: “files/bewertungen”.'];
